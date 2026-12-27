@@ -1,0 +1,71 @@
+{
+  "store": "offline",
+  "results": [
+    {
+      "action": "skip",
+      "name": "paid-contest",
+      "learned_from": "hunter",
+      "hash": "62600ffc2745"
+    },
+    {
+      "action": "work",
+      "name": "free-hackathon",
+      "learned_from": "hunter",
+      "hash": "acfcf6d11e7d"
+    },
+    {
+      "action": "skip",
+      "name": "kyc-giveaway",
+      "learned_from": "hunter",
+      "hash": "8c6443a2a3e6"
+    },
+    {
+      "action": "screen-first",
+      "name": "unknown"
+    }
+  ],
+  "audit": [
+    {
+      "op": "put",
+      "key": "screen:paid-contest",
+      "author": "hunter",
+      "hash": "62600ffc2745"
+    },
+    {
+      "op": "put",
+      "key": "screen:free-hackathon",
+      "author": "hunter",
+      "hash": "acfcf6d11e7d"
+    },
+    {
+      "op": "put",
+      "key": "screen:kyc-giveaway",
+      "author": "hunter",
+      "hash": "8c6443a2a3e6"
+    },
+    {
+      "op": "search",
+      "query": "paid-contest",
+      "author": "executor",
+      "hits": 1
+    },
+    {
+      "op": "search",
+      "query": "free-hackathon",
+      "author": "executor",
+      "hits": 1
+    },
+    {
+      "op": "search",
+      "query": "kyc-giveaway",
+      "author": "executor",
+      "hits": 1
+    },
+    {
+      "op": "search",
+      "query": "unknown",
+      "author": "executor",
+      "hits": 0
+    }
+  ]
+}
